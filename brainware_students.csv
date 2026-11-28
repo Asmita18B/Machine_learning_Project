@@ -1,0 +1,201 @@
+student_id,student_name,gender,age,department,semester,residence,travel_time,study_hours_per_week,attendance_percent,previous_backlogs,prev_sem_cgpa,parent_education,family_income,internet_access,part_time_job,extracurricular,mentor_support,sleep_hours,stress_level,health_status,scholarship,internal_1,internal_2,final_score
+BU2500,Dipanjan Majumdar,Male,19,Biotechnology,3,Hostel,1,10.3,76.3,1,5.65,Graduate,Low,Yes,No,No,Yes,6.8,4,1,No,8.3,6.4,43.0
+BU2501,Sagnik Pal,Male,21,Biotechnology,6,Day Scholar,4,5.9,81.9,0,6.43,Postgraduate,Medium,Yes,No,No,No,5.5,3,4,No,10.3,11.6,53.0
+BU2502,Kaushik Sharma,Male,18,CSE,2,Day Scholar,3,11.0,53.8,2,6.98,Postgraduate,Medium,No,No,No,Yes,8.0,4,3,No,1.8,5.9,15.0
+BU2503,Imran Sen,Male,20,BBA,3,Day Scholar,1,15.3,89.4,0,9.07,School,Medium,Yes,No,No,No,8.3,1,4,No,15.6,17.6,69.0
+BU2504,Rohan Dutta,Male,21,IT,6,Day Scholar,3,13.8,82.5,0,8.0,Graduate,Low,Yes,Yes,Yes,Yes,8.6,5,3,No,16.5,16.7,60.0
+BU2505,Mousumi Gupta,Female,21,ECE,6,Hostel,1,62.0,66.9,2,5.99,School,Low,Yes,Yes,No,Yes,,4,1,No,10.9,8.3,37.0
+BU2506,Aman Das,Male,20,CSE,6,Day Scholar,2,9.9,60.4,1,7.42,Graduate,Low,Yes,Yes,Yes,Yes,6.0,4,3,No,7.7,9.5,36.0
+BU2507,Tanmoy Singh,Male,19,IT,1,Day Scholar,2,16.1,84.7,1,6.34,School,High,Yes,No,Yes,Yes,6.6,5,5,No,10.6,13.8,62.0
+BU2508,Riya Sharma,Female,19,IT,3,Day Scholar,3,9.3,79.8,0,7.31,School,Low,Yes,No,Yes,Yes,6.3,4,3,No,9.8,14.2,56.0
+BU2509,Sourav Biswas,Male,20,Biotechnology,6,Day Scholar,4,10.2,78.5,2,6.41,Postgraduate,Low,Yes,No,Yes,Yes,7.2,4,4,No,13.1,8.2,39.0
+BU2510,Imran Dutta,Male,21,BBA,7,Day Scholar,2,13.1,75.9,0,7.05,Graduate,High,Yes,No,No,Yes,8.3,3,1,Yes,15.7,13.2,62.0
+BU2511,Tanisha Roy,Female,19,CSE,2,Hostel,1,4.8,89.8,0,6.94,School,High,Yes,No,Yes,No,4.1,5,2,No,12.5,10.9,53.0
+BU2512,Sagnik Roy,Male,19,ECE,4,Day Scholar,3,9.1,100.0,0,5.3,Graduate,Medium,Yes,Yes,Yes,Yes,7.2,3,2,No,10.8,13.3,42.0
+BU2513,Sohini Biswas,Female,22,ECE,7,Day Scholar,3,12.6,76.3,0,5.54,School,Low,Yes,No,No,Yes,7.0,2,2,No,12.0,6.8,56.0
+BU2514,Ritwik Bose,Male,19,BBA,1,Hostel,1,8.4,81.3,0,6.99,Graduate,Low,Yes,No,No,No,7.1,1,3,No,10.0,8.8,44.0
+BU2515,Kaushik Sarkar,Male,22,BBA,8,Hostel,1,8.3,63.9,0,5.71,Graduate,,Yes,No,Yes,No,7.5,5,5,No,7.9,8.5,40.0
+BU2516,Nandini Laha,Female,20,ECE,4,Hostel,1,8.9,65.5,0,7.38,School,Low,Yes,No,No,No,5.8,3,4,No,13.2,6.3,34.0
+BU2517,Sharmin Sharma,Female,20,IT,6,Day Scholar,3,5.1,94.9,0,8.32,School,Low,Yes,No,No,Yes,7.8,3,1,No,12.3,14.6,61.0
+BU2518,Anushka Majumdar,Female,19,BBA,4,Day Scholar,1,12.9,94.7,2,5.66,School,High,Yes,No,Yes,Yes,7.1,3,5,No,12.1,9.6,66.0
+BU2519,Tanisha Laha,Female,20,Civil Engg,4,Hostel,1,1.1,63.6,1,4.83,Graduate,Low,Yes,No,No,Yes,6.5,4,1,No,6.2,0.2,27.0
+BU2520,Ritwik Sen,Male,19,BBA,4,Day Scholar,1,10.5,66.2,3,6.53,School,Low,Yes,No,Yes,No,6.8,2,1,No,11.3,7.1,30.0
+BU2521,Ankita Mukherjee,Female,19,Biotechnology,1,Hostel,1,11.1,71.8,1,9.02,Graduate,Low,Yes,No,No,Yes,6.3,3,1,No,13.4,15.5,44.0
+BU2522,Ankita Majumdar,Female,22,CSE,8,Day Scholar,3,8.1,68.3,0,6.21,Graduate,Low,Yes,No,Yes,No,6.9,1,5,Yes,6.4,10.8,40.0
+BU2523,Sneha Ghosh,Female,21,CSE,7,Hostel,1,9.9,74.8,1,7.29,School,Low,Yes,No,Yes,Yes,7.4,3,4,No,7.9,11.9,54.0
+BU2524,Ritwik Das,Male,21,Biotechnology,8,Day Scholar,1,14.6,68.8,0,6.12,School,High,No,No,Yes,No,5.4,1,1,No,13.9,5.5,55.0
+BU2525,Riya Bose,Female,21,BBA,5,Hostel,1,17.8,81.8,0,7.54,School,High,Yes,No,Yes,No,6.4,2,5,No,16.7,15.5,59.0
+BU2526,Sharmin Pal,Female,22,ECE,8,Day Scholar,2,6.5,78.8,1,6.88,Graduate,High,Yes,No,No,No,6.3,3,4,No,7.9,10.5,39.0
+BU2527,Sharmin Majumdar,Female,18,IT,1,Hostel,1,12.7,83.3,0,7.74,Graduate,Low,Yes,No,No,No,6.7,2,5,No,12.2,14.8,61.0
+BU2528,Rahul Bose,Male,19,IT,3,Day Scholar,3,3.5,59.7,1,6.53,Graduate,High,Yes,No,No,No,6.5,4,3,No,7.0,8.4,33.0
+BU2529,Sayani Roy,Female,20,BCA,5,Day Scholar,3,4.6,66.0,1,7.21,Graduate,High,Yes,No,Yes,Yes,4.8,1,3,No,9.8,12.2,44.0
+BU2530,Sohini Das,Female,20,IT,4,Hostel,1,10.9,76.6,3,6.15,Postgraduate,Low,Yes,No,No,Yes,7.3,2,5,No,9.3,6.1,39.0
+BU2531,Sourav Mukherjee,Male,19,ECE,1,Day Scholar,2,9.0,75.4,0,7.9,Postgraduate,Medium,Yes,No,Yes,No,8.1,2,1,No,15.9,17.5,58.0
+BU2532,Partha Mitra,Male,19,BCA,1,Day Scholar,1,9.1,79.8,0,8.66,School,Medium,Yes,No,Yes,No,6.0,3,2,No,11.5,17.5,46.0
+BU2533,Aman Sen,Male,19,Civil Engg,4,Day Scholar,2,14.4,92.1,0,7.73,Graduate,Low,Yes,No,No,No,7.0,3,2,No,12.3,17.3,58.0
+BU2534,Trisha Paul,Female,22,Civil Engg,7,Hostel,1,2.4,73.9,0,7.05,Graduate,Medium,Yes,Yes,No,Yes,6.0,2,1,No,6.9,9.9,47.0
+BU2535,Nandini Das,Female,21,ECE,5,Hostel,1,13.6,82.6,0,7.25,,Medium,Yes,No,Yes,No,7.0,4,4,Yes,14.4,10.4,59.0
+BU2536,Koyel Singh,Female,20,CSE,3,Hostel,1,5.3,74.3,1,6.69,School,Low,Yes,No,No,No,6.5,3,3,No,11.1,9.7,41.0
+BU2537,Madhuri Chatterjee,Female,21,CSE,7,Day Scholar,2,4.3,63.6,0,5.8,School,Medium,Yes,No,Yes,No,8.0,5,3,No,4.1,9.6,38.0
+BU2538,Shruti Roy,Female,21,ECE,8,Hostel,1,8.9,72.4,0,5.65,,Medium,Yes,No,No,No,6.2,4,4,No,15.7,9.8,41.0
+BU2539,Partha Pal,Male,20,CSE,3,Day Scholar,3,8.8,77.2,0,7.25,School,Low,Yes,No,Yes,No,7.5,4,3,No,14.4,12.9,53.0
+BU2540,Puja Bose,Female,22,CSE,8,Day Scholar,2,11.5,51.0,0,7.19,,Medium,Yes,No,No,No,6.0,3,5,No,9.3,8.5,48.0
+BU2541,Dipanjan Gupta,Male,19,CSE,2,Day Scholar,3,14.1,67.1,0,6.15,Postgraduate,Low,Yes,No,No,Yes,6.2,3,5,No,3.7,11.7,53.0
+BU2542,Sagnik Majumdar,Male,21,Civil Engg,5,Day Scholar,3,10.6,68.6,1,6.83,Graduate,Medium,Yes,No,No,Yes,6.9,3,5,No,5.5,5.5,49.0
+BU2543,Rohan Khan,Male,19,CSE,3,Hostel,1,15.5,84.6,0,7.34,School,Low,Yes,No,Yes,Yes,5.0,3,3,No,18.7,16.4,70.0
+BU2544,Ritwik Banerjee,Male,21,CSE,6,Hostel,1,9.0,78.3,0,6.27,Postgraduate,Low,Yes,No,Yes,Yes,5.8,2,4,No,13.1,12.8,61.0
+BU2545,Ishita Sarkar,Female,18,Biotechnology,1,Day Scholar,3,10.8,82.1,0,6.29,Graduate,Low,Yes,No,Yes,No,7.7,1,2,No,13.8,14.9,55.0
+BU2546,Trisha Bose,Female,19,BBA,1,Day Scholar,4,15.8,93.0,0,9.02,Graduate,Low,Yes,No,Yes,Yes,6.0,2,5,No,17.7,18.4,85.0
+BU2547,Suman Gupta,Male,21,BCA,8,Day Scholar,4,7.7,84.2,0,5.73,School,Medium,Yes,No,Yes,Yes,5.3,4,2,No,7.8,6.8,41.0
+BU2548,Sagnik Paul,Male,19,IT,2,Day Scholar,3,16.9,94.6,0,8.76,Postgraduate,High,Yes,No,No,No,5.2,2,1,No,19.0,20.0,79.0
+BU2549,Madhuri Chakraborty,Female,22,Civil Engg,8,Day Scholar,2,13.0,100.0,0,8.04,Graduate,Low,Yes,No,Yes,Yes,6.9,2,2,No,20.0,20.0,82.0
+BU2550,Madhuri Paul,Female,21,Civil Engg,6,Hostel,1,21.0,81.3,0,7.4,,Medium,Yes,No,Yes,No,6.2,4,2,No,18.3,17.3,76.0
+BU2551,Payel Mondal,Female,20,BBA,5,Day Scholar,4,6.6,84.0,1,7.52,School,High,Yes,No,No,No,6.8,1,3,No,15.5,16.6,53.0
+BU2552,Sreya Chatterjee,Female,21,Civil Engg,6,Day Scholar,1,7.6,73.3,2,7.35,School,Low,Yes,No,Yes,Yes,3.7,5,1,No,8.3,4.8,43.0
+BU2553,Soumya Singh,Male,18,ECE,1,Day Scholar,1,15.6,80.2,0,6.79,School,Medium,Yes,No,No,Yes,5.9,3,5,No,15.2,18.8,60.0
+BU2554,Abhishek Paul,Male,19,ECE,1,Hostel,1,5.7,56.9,0,5.48,School,Medium,Yes,Yes,Yes,No,5.9,3,4,Yes,12.4,11.6,43.0
+BU2555,Kaushik Laha,Male,18,BCA,1,Day Scholar,3,14.0,63.1,0,6.92,School,Medium,Yes,No,Yes,Yes,7.6,2,5,No,12.4,9.9,58.0
+BU2556,Sayani Chakraborty,Female,19,BBA,1,Day Scholar,3,3.5,77.3,0,6.86,Postgraduate,High,Yes,No,Yes,No,7.7,3,3,No,13.6,12.0,54.0
+BU2557,Abhishek Majumdar,Male,21,CSE,8,Day Scholar,1,7.6,76.9,1,6.79,Graduate,Low,Yes,No,No,No,7.5,4,2,Yes,8.5,16.3,45.0
+BU2558,Ritwik Majumdar,Male,20,ECE,4,Day Scholar,1,3.6,82.2,0,8.82,Graduate,,Yes,No,No,No,4.6,2,3,Yes,10.4,15.1,63.0
+BU2559,Shruti Halder,Female,19,CSE,1,Hostel,1,12.6,65.4,2,5.18,Graduate,High,Yes,No,Yes,No,7.7,3,1,No,10.7,5.9,43.0
+BU2560,Dipanjan Chatterjee,Male,20,Biotechnology,3,Day Scholar,2,58.0,69.3,1,5.59,Postgraduate,Medium,Yes,No,No,Yes,8.1,3,2,No,7.3,9.7,44.0
+BU2561,Kaushik Biswas,Male,18,BBA,2,Day Scholar,3,4.5,73.5,1,6.24,School,Medium,Yes,No,Yes,No,5.9,3,2,No,0.0,7.2,40.0
+BU2562,Tanisha Sen,Female,22,CSE,8,Day Scholar,1,10.4,85.3,1,5.56,Graduate,High,No,No,Yes,No,7.0,4,5,Yes,10.6,9.9,41.0
+BU2563,Ananya Saha,Female,21,Civil Engg,7,Hostel,1,7.6,65.3,0,6.2,School,High,Yes,No,Yes,Yes,7.2,4,2,No,8.9,5.3,45.0
+BU2564,Sharmin Banerjee,Female,19,Civil Engg,1,Day Scholar,3,11.7,67.5,4,6.3,School,High,Yes,No,Yes,Yes,6.3,4,3,No,8.6,3.9,16.0
+BU2565,Debjani Laha,Female,20,BCA,3,Day Scholar,4,15.6,87.0,0,7.64,School,Low,Yes,No,Yes,No,6.9,2,5,No,16.0,14.3,64.0
+BU2566,Moumita Sen,Female,20,ECE,6,Hostel,1,11.8,81.8,2,8.45,Graduate,Medium,Yes,No,Yes,Yes,5.9,5,1,No,5.8,10.9,39.0
+BU2567,Priya Halder,Female,19,BBA,4,Day Scholar,3,8.5,98.0,0,6.32,Graduate,High,Yes,No,No,Yes,6.9,5,1,No,15.9,10.3,65.0
+BU2568,Priya Dutta,Female,18,CSE,2,Hostel,1,6.4,72.0,1,5.87,Graduate,Medium,Yes,Yes,Yes,Yes,6.6,4,1,No,13.5,11.2,33.0
+BU2569,Nandini Gupta,Female,20,CSE,4,Hostel,1,13.1,63.8,1,7.45,Graduate,Medium,Yes,No,Yes,Yes,7.0,4,1,No,17.3,5.7,54.0
+BU2570,Sourav Halder,Male,19,IT,4,Day Scholar,3,8.4,63.6,1,5.11,School,Medium,Yes,No,Yes,Yes,8.8,2,4,No,5.2,2.8,35.0
+BU2571,Pranjal Chatterjee,Male,20,ECE,6,Day Scholar,3,11.8,60.5,3,6.55,Graduate,Medium,Yes,No,No,No,5.6,5,2,No,8.4,8.6,38.0
+BU2572,Vikram Gupta,Male,20,BCA,5,Day Scholar,4,12.3,82.7,1,9.2,Postgraduate,Low,Yes,No,Yes,Yes,8.0,3,4,No,20.0,18.6,74.0
+BU2573,Tanmoy Nandi,Male,20,CSE,4,Day Scholar,1,3.9,87.7,1,6.7,Graduate,Medium,Yes,Yes,Yes,No,6.9,4,4,No,7.2,12.0,38.0
+BU2574,Suman Pal,Male,21,CSE,5,Hostel,1,7.5,80.3,0,8.31,Graduate,High,Yes,No,Yes,Yes,6.8,3,4,No,13.4,15.0,63.0
+BU2575,Sohini Chakraborty,Female,21,BCA,7,Day Scholar,3,9.0,72.4,1,6.95,Graduate,Medium,Yes,No,No,Yes,4.4,1,2,No,14.0,16.2,53.0
+BU2576,Mousumi Chatterjee,Female,19,Biotechnology,1,Day Scholar,4,9.0,86.9,0,6.62,School,Low,Yes,No,Yes,Yes,7.8,4,2,No,12.0,10.0,51.0
+BU2577,Kaushik Mukherjee,Male,20,Biotechnology,4,Hostel,1,3.3,71.8,1,8.02,Postgraduate,Medium,Yes,No,No,Yes,5.5,3,5,No,7.5,10.3,43.0
+BU2578,Ayan Nandi,Male,21,BCA,7,Day Scholar,3,12.2,74.5,0,8.22,School,Low,No,No,No,No,5.7,3,1,Yes,14.6,13.1,68.0
+BU2579,Ananya Mukherjee,Female,19,Civil Engg,3,Hostel,1,11.8,75.0,2,7.59,School,Low,Yes,No,Yes,No,6.5,2,4,No,7.5,13.3,50.0
+BU2580,Soumya Pal,Male,22,BBA,7,Day Scholar,4,17.5,73.8,0,7.48,Graduate,Medium,Yes,No,No,Yes,6.4,1,3,No,14.6,14.9,65.0
+BU2581,Sohini Halder,Female,18,BCA,2,Day Scholar,1,5.6,62.9,2,6.26,School,High,No,Yes,No,No,5.8,3,5,No,11.0,7.3,34.0
+BU2582,Kaushik Chakraborty,Male,18,ECE,1,Day Scholar,4,12.2,77.8,0,7.91,School,Medium,Yes,No,Yes,Yes,8.4,3,1,Yes,9.8,11.3,50.0
+BU2583,Ananya Paul,Female,21,IT,7,Day Scholar,1,5.8,56.1,0,7.34,Graduate,High,Yes,Yes,Yes,No,7.5,4,3,No,9.5,8.9,24.0
+BU2584,Partha Saha,Male,22,Biotechnology,7,Day Scholar,2,8.0,84.8,0,6.21,School,Low,Yes,No,No,No,9.4,2,4,No,11.7,11.7,49.0
+BU2585,Aritra Sen,Male,18,ECE,2,Hostel,1,7.1,69.4,0,5.36,Postgraduate,Low,No,No,Yes,Yes,5.9,3,2,No,4.0,2.9,40.0
+BU2586,Sagnik Das,Male,21,BCA,8,Hostel,1,5.5,78.6,0,6.42,School,High,Yes,No,No,No,5.9,3,5,No,10.9,8.4,34.0
+BU2587,Sohini Gupta,Female,21,ECE,5,Day Scholar,2,6.1,70.9,1,8.06,Graduate,Medium,Yes,No,No,No,8.9,2,5,No,6.3,9.9,44.0
+BU2588,Payel Biswas,Female,19,CSE,1,Day Scholar,1,8.7,73.6,0,6.77,Graduate,High,Yes,No,Yes,No,5.4,4,3,No,6.0,9.9,49.0
+BU2589,Rajdeep Sarkar,Male,21,CSE,5,Day Scholar,4,7.5,71.6,1,6.8,Graduate,Medium,Yes,No,No,Yes,,2,2,No,13.5,11.7,52.0
+BU2590,Ritwik Mondal,Male,20,ECE,3,Day Scholar,1,11.7,71.6,0,7.34,Postgraduate,Low,Yes,Yes,Yes,Yes,6.4,2,1,No,7.6,9.3,57.0
+BU2591,Ritwik Khan,Male,21,BCA,8,Day Scholar,3,4.4,63.0,1,5.62,Graduate,Medium,Yes,No,No,No,6.5,3,4,Yes,8.2,4.2,25.0
+BU2592,Ananya Das,Female,20,BCA,3,Day Scholar,1,7.3,63.4,0,4.34,Graduate,Low,Yes,No,Yes,No,5.2,3,5,Yes,8.3,3.3,18.0
+BU2593,Ayan Paul,Male,19,IT,1,Day Scholar,3,9.6,66.7,1,6.02,Graduate,Low,Yes,Yes,Yes,Yes,6.0,5,1,No,6.8,4.3,35.0
+BU2594,Sharmin Das,Female,21,CSE,8,Day Scholar,3,10.6,88.8,1,6.75,Graduate,Medium,Yes,No,No,Yes,8.9,3,5,No,15.3,16.5,50.0
+BU2595,Aman Chatterjee,Male,18,BBA,2,Day Scholar,4,12.8,87.6,1,8.25,School,Medium,Yes,Yes,Yes,Yes,7.0,2,2,Yes,18.7,17.2,68.0
+BU2596,Abhishek Laha,Male,20,CSE,3,Day Scholar,1,12.8,77.2,3,5.96,Postgraduate,Medium,Yes,No,No,Yes,8.5,3,2,No,11.6,17.2,31.0
+BU2597,Sneha Halder,Female,20,IT,6,Day Scholar,4,11.2,80.7,0,7.42,School,Medium,Yes,No,Yes,No,6.1,4,1,No,15.0,11.1,54.0
+BU2598,Ayan Saha,Male,20,BBA,3,Day Scholar,2,3.6,69.8,0,5.87,School,Medium,Yes,No,No,No,7.0,3,4,Yes,13.1,4.8,40.0
+BU2599,Rohan Sarkar,Male,20,IT,3,Day Scholar,2,7.8,72.2,2,5.59,School,High,No,No,Yes,No,7.5,4,5,No,8.4,7.0,40.0
+BU2600,Debjani Gupta,Female,20,ECE,4,Day Scholar,4,2.4,46.6,3,7.06,School,High,Yes,No,Yes,Yes,7.5,4,1,No,9.5,1.3,19.0
+BU2601,Sagnik Mondal,Male,18,CSE,2,Day Scholar,3,1.0,70.6,0,6.63,Postgraduate,Medium,Yes,No,Yes,No,6.6,4,2,No,13.6,12.5,34.0
+BU2602,Ananya Chakraborty,Female,20,CSE,5,Day Scholar,4,8.3,92.4,0,6.52,School,Medium,Yes,No,No,Yes,6.9,3,4,No,19.1,13.6,63.0
+BU2603,Rahul Mitra,Male,22,Biotechnology,8,Day Scholar,1,7.3,70.7,1,7.67,School,Low,Yes,No,Yes,Yes,8.0,2,2,No,9.9,9.7,34.0
+BU2604,Ankita Mondal,Female,22,ECE,8,Day Scholar,4,11.4,91.9,0,9.05,Postgraduate,Medium,Yes,No,Yes,No,7.2,2,1,Yes,17.4,18.2,54.0
+BU2605,Swati Bose,Female,21,Biotechnology,6,Hostel,1,4.1,81.5,0,6.31,Graduate,Medium,No,No,No,Yes,,2,5,No,17.8,11.7,53.0
+BU2606,Shruti Sharma,Female,20,Biotechnology,5,Day Scholar,1,8.2,48.2,0,6.57,Graduate,Low,Yes,No,No,Yes,6.1,4,4,No,7.9,9.8,47.0
+BU2607,Rajdeep Pal,Male,19,CSE,2,Hostel,1,12.7,67.7,0,7.16,Postgraduate,Low,Yes,No,Yes,No,5.6,4,5,No,9.3,10.6,54.0
+BU2608,Sohini Chatterjee,Female,21,IT,7,Day Scholar,3,6.4,73.3,1,6.96,School,Low,Yes,Yes,No,No,4.9,2,2,No,18.3,14.7,52.0
+BU2609,Debjani Nandi,Female,19,BBA,1,Day Scholar,1,13.6,77.7,0,6.64,Graduate,Medium,Yes,Yes,Yes,No,7.7,3,3,No,9.6,18.8,62.0
+BU2610,Mousumi Das,Female,20,CSE,6,Day Scholar,3,1.0,66.2,1,5.52,School,Medium,Yes,Yes,No,No,8.0,4,3,No,10.6,7.5,33.0
+BU2611,Payel Khan,Female,22,CSE,7,Hostel,1,6.0,55.9,1,7.05,School,Low,Yes,No,No,No,6.0,4,5,No,1.4,0.5,13.0
+BU2612,Ayan Singh,Male,20,Biotechnology,4,Hostel,1,7.8,69.3,0,6.53,Postgraduate,High,No,No,Yes,No,6.5,4,4,No,10.6,11.3,41.0
+BU2613,Ankita Saha,Female,20,Biotechnology,5,Day Scholar,4,2.8,65.5,2,6.09,Postgraduate,Low,Yes,No,No,No,9.0,3,3,No,4.1,13.0,34.0
+BU2614,Vikram Singh,Male,22,IT,7,Day Scholar,2,14.1,58.1,0,7.54,Graduate,Low,Yes,Yes,Yes,No,6.6,2,5,No,9.5,9.4,37.0
+BU2615,Partha Das,Male,21,BCA,8,Day Scholar,3,15.7,100.0,0,7.72,Graduate,Medium,Yes,No,Yes,No,6.7,1,5,Yes,14.1,20.0,65.0
+BU2616,Nandini Sharma,Female,19,ECE,1,Hostel,1,10.8,80.6,3,5.63,Postgraduate,Medium,Yes,No,No,Yes,7.2,4,3,No,7.9,5.9,28.0
+BU2617,Moumita Bose,Female,20,BCA,5,Hostel,1,12.9,89.0,0,6.64,Graduate,High,Yes,No,No,Yes,8.2,2,4,No,15.3,13.7,60.0
+BU2618,Sneha Khan,Female,20,IT,4,Day Scholar,3,13.5,81.7,0,8.03,Graduate,High,Yes,No,Yes,No,7.4,2,3,No,10.6,16.9,62.0
+BU2619,Debojyoti Mukherjee,Male,18,ECE,2,Day Scholar,2,9.3,70.8,0,7.42,School,High,Yes,No,No,No,8.0,4,1,Yes,14.6,12.9,58.0
+BU2620,Swati Paul,Female,22,Biotechnology,7,Day Scholar,3,14.2,100.0,0,8.62,Graduate,Medium,Yes,No,No,Yes,5.7,3,1,No,18.2,14.8,69.0
+BU2621,Sneha Mukherjee,Female,18,BCA,2,Day Scholar,3,8.2,64.1,0,6.27,School,Medium,Yes,No,Yes,No,7.8,3,5,No,3.6,13.4,40.0
+BU2622,Soumya Mondal,Male,20,IT,3,Day Scholar,3,5.5,83.9,1,7.5,School,Low,Yes,No,Yes,No,6.7,2,2,Yes,8.2,9.4,36.0
+BU2623,Mousumi Nandi,Female,19,Biotechnology,4,Day Scholar,3,11.6,85.8,1,7.79,School,Medium,Yes,No,Yes,Yes,5.9,3,4,Yes,12.8,15.1,68.0
+BU2624,Ankita Chakraborty,Female,19,IT,2,Day Scholar,4,6.4,72.6,0,7.02,Graduate,Low,Yes,Yes,No,No,7.4,2,3,No,20.0,12.4,51.0
+BU2625,Partha Mondal,Male,21,BCA,6,Day Scholar,1,13.1,78.1,0,8.28,Graduate,Low,Yes,No,Yes,No,9.6,3,5,No,15.4,13.3,66.0
+BU2626,Subham Roy,Male,21,BCA,6,Day Scholar,1,12.0,73.5,0,7.36,Postgraduate,Medium,Yes,Yes,No,Yes,7.1,3,3,No,8.0,12.1,46.0
+BU2627,Sneha Nandi,Female,19,ECE,1,Hostel,1,14.3,81.5,0,8.29,Postgraduate,Low,Yes,No,Yes,No,8.0,2,4,No,16.7,19.5,58.0
+BU2628,Sreya Biswas,Female,19,Biotechnology,2,Hostel,1,11.3,61.1,1,6.14,School,Medium,Yes,Yes,Yes,Yes,6.5,3,3,No,6.0,9.0,43.0
+BU2629,Sreya Laha,Female,20,ECE,4,Day Scholar,4,5.8,72.1,1,6.12,Postgraduate,High,Yes,No,No,No,5.1,4,5,No,5.7,10.8,36.0
+BU2630,Moumita Sarkar,Female,22,Civil Engg,8,Day Scholar,2,4.8,53.2,1,5.36,Postgraduate,Medium,Yes,No,No,No,7.4,2,5,No,6.9,1.5,32.0
+BU2631,Swati Pal,Female,19,Civil Engg,4,Hostel,1,7.1,74.9,2,6.75,School,,Yes,No,Yes,Yes,5.7,2,3,No,7.7,8.2,34.0
+BU2632,Rima Khan,Female,19,Biotechnology,4,Day Scholar,1,19.4,79.9,0,8.54,Graduate,Low,Yes,No,Yes,Yes,6.6,3,1,Yes,14.0,15.4,64.0
+BU2633,Payel Chakraborty,Female,20,Biotechnology,6,Hostel,1,1.0,66.8,1,6.58,School,Medium,Yes,No,No,Yes,9.0,3,3,No,8.9,7.4,29.0
+BU2634,Imran Saha,Male,22,CSE,7,Day Scholar,3,16.6,73.6,3,7.22,School,Low,Yes,No,No,Yes,4.8,4,3,Yes,14.6,9.1,49.0
+BU2635,Soumya Saha,Male,19,BBA,2,Hostel,1,12.1,87.0,0,9.3,School,Low,Yes,No,No,Yes,7.2,4,4,No,18.9,13.2,66.0
+BU2636,Anushka Nandi,Female,20,BCA,6,Day Scholar,1,10.5,80.8,0,8.52,Graduate,Low,Yes,No,No,No,7.4,4,1,No,11.1,13.5,61.0
+BU2637,Sourav Ghosh,Male,21,BBA,8,Day Scholar,3,15.3,89.8,0,7.88,School,Medium,Yes,No,Yes,No,7.2,3,2,Yes,17.1,19.5,69.0
+BU2638,Rahul Saha,Male,22,BBA,8,Day Scholar,3,9.5,89.6,2,5.31,Postgraduate,Medium,Yes,No,Yes,Yes,6.2,4,1,Yes,9.7,10.5,46.0
+BU2639,Debojyoti Bose,Male,19,CSE,3,Day Scholar,4,3.5,46.9,0,5.35,Postgraduate,Medium,Yes,No,Yes,No,7.0,5,3,Yes,1.6,1.7,28.0
+BU2640,Pranjal Nandi,Male,22,CSE,7,Day Scholar,4,14.4,80.0,0,9.21,School,High,Yes,Yes,Yes,No,5.8,2,2,No,17.6,19.3,65.0
+BU2641,Trisha Roy,Female,21,BCA,7,Day Scholar,2,11.7,62.3,1,4.95,Postgraduate,High,Yes,No,Yes,No,8.5,4,2,No,4.1,3.3,45.0
+BU2642,Rima Singh,Female,19,CSE,2,Day Scholar,3,20.3,65.0,0,6.24,Graduate,Medium,Yes,No,No,No,7.0,3,5,No,15.4,11.7,56.0
+BU2643,Arnab Halder,Male,22,BCA,7,Day Scholar,1,11.9,65.2,1,7.14,School,Medium,Yes,No,No,Yes,8.3,2,1,No,12.4,15.3,40.0
+BU2644,Mousumi Mitra,Female,22,CSE,8,Hostel,1,10.1,55.0,0,5.83,Graduate,Medium,Yes,Yes,No,No,6.5,3,5,No,2.8,10.9,37.0
+BU2645,Subham Majumdar,Male,22,ECE,8,Hostel,1,13.2,85.9,0,8.82,School,Low,No,No,Yes,Yes,7.8,3,5,Yes,16.4,20.0,65.0
+BU2646,Moumita Laha,Female,21,CSE,7,Hostel,1,20.2,81.6,0,8.09,Graduate,Medium,Yes,No,No,No,7.6,1,1,No,17.9,13.0,65.0
+BU2647,Mousumi Mondal,Female,19,BBA,3,Day Scholar,3,10.7,80.9,0,8.0,Postgraduate,Medium,Yes,No,Yes,No,5.6,1,4,No,14.1,12.0,56.0
+BU2648,Suman Paul,Male,19,IT,4,Hostel,1,11.7,62.5,1,7.16,School,High,Yes,Yes,No,Yes,8.6,4,4,Yes,14.2,10.6,38.0
+BU2649,Ayan Sen,Male,21,ECE,7,Day Scholar,1,6.1,68.8,0,7.4,School,Low,Yes,No,Yes,No,9.8,3,5,No,8.6,13.3,50.0
+BU2650,Puja Ghosh,Female,19,IT,1,Hostel,1,1.0,76.0,0,5.23,School,High,Yes,No,Yes,Yes,8.0,4,1,Yes,3.8,4.8,41.0
+BU2651,Sayan Pal,Male,19,ECE,2,Day Scholar,4,18.1,80.6,0,6.26,School,Low,Yes,No,Yes,No,5.3,3,1,No,12.8,11.4,59.0
+BU2652,Sharmin Gupta,Female,19,BBA,2,Hostel,1,13.7,60.7,3,5.3,School,Low,Yes,No,No,No,5.9,4,3,No,8.8,7.8,41.0
+BU2653,Payel Banerjee,Female,20,CSE,4,Hostel,1,11.2,76.9,0,5.73,Graduate,Medium,Yes,No,No,No,4.4,3,1,No,7.6,8.3,49.0
+BU2654,Trisha Majumdar,Female,19,BCA,1,Day Scholar,4,8.2,76.5,1,7.1,School,Low,Yes,Yes,No,No,5.9,2,2,No,15.8,9.6,41.0
+BU2655,Swati Biswas,Female,18,BCA,2,Day Scholar,4,1.0,55.5,2,6.22,Graduate,Medium,Yes,No,Yes,Yes,8.8,2,1,No,3.1,7.2,25.0
+BU2656,Debojyoti Chakraborty,Male,22,Civil Engg,8,Hostel,1,7.7,78.8,0,5.71,School,Medium,Yes,No,Yes,No,8.0,5,5,No,6.4,5.1,33.0
+BU2657,Aditi Halder,Female,19,IT,4,Day Scholar,2,4.6,67.7,4,6.79,Graduate,Low,No,No,No,Yes,5.8,3,2,No,0.9,4.8,22.0
+BU2658,Soumya Dutta,Male,22,Biotechnology,7,Day Scholar,4,13.8,56.5,1,8.27,Graduate,High,No,Yes,No,Yes,5.4,4,3,No,13.2,8.3,45.0
+BU2659,Subham Laha,Male,19,CSE,1,Hostel,1,11.7,88.4,0,6.65,Postgraduate,Medium,Yes,No,No,No,6.1,2,2,No,13.6,12.0,61.0
+BU2660,Trisha Biswas,Female,19,Civil Engg,1,Hostel,1,16.4,75.2,0,5.91,Graduate,Low,Yes,No,No,No,8.0,2,4,No,11.0,14.4,58.0
+BU2661,Aritra Majumdar,Male,22,CSE,8,Day Scholar,2,18.4,91.0,0,7.71,School,Low,Yes,No,No,Yes,7.4,3,3,No,15.4,20.0,84.0
+BU2662,Ayan Ghosh,Male,22,IT,8,Day Scholar,1,13.3,78.5,1,7.85,Graduate,Medium,Yes,No,No,Yes,8.5,3,4,Yes,15.8,10.9,47.0
+BU2663,Madhuri Saha,Female,18,CSE,1,Hostel,1,12.0,78.3,0,5.3,School,Medium,Yes,Yes,Yes,No,6.1,4,5,No,5.6,2.3,43.0
+BU2664,Priya Sharma,Female,19,Biotechnology,2,Hostel,1,13.8,100.0,0,8.58,School,Medium,Yes,No,No,Yes,7.0,1,5,No,20.0,20.0,92.0
+BU2665,Sagnik Singh,Male,20,ECE,4,Day Scholar,1,9.0,71.7,1,6.75,School,High,Yes,No,Yes,No,6.0,4,4,No,6.9,8.5,40.0
+BU2666,Swati Khan,Female,21,Civil Engg,6,Day Scholar,1,9.5,87.6,0,7.81,School,High,Yes,No,Yes,No,6.6,2,4,No,14.8,10.3,56.0
+BU2667,Ankita Banerjee,Female,22,CSE,7,Day Scholar,1,8.9,99.4,0,8.05,Graduate,Medium,Yes,No,No,Yes,,3,1,No,12.8,19.2,71.0
+BU2668,Anushka Singh,Female,18,Biotechnology,1,Hostel,1,13.5,68.7,2,5.3,Graduate,Medium,Yes,No,No,Yes,6.5,3,4,No,8.8,10.2,43.0
+BU2669,Trisha Gupta,Female,18,IT,2,Day Scholar,4,17.6,75.7,0,8.45,Postgraduate,Low,Yes,No,No,No,7.5,4,3,No,9.8,11.5,65.0
+BU2670,Aman Sarkar,Male,19,CSE,1,Day Scholar,3,12.8,82.2,0,7.75,School,High,Yes,Yes,No,Yes,,3,2,No,10.5,14.7,67.0
+BU2671,Imran Pal,Male,20,BBA,5,Hostel,1,16.4,85.3,0,8.11,Graduate,Low,Yes,No,Yes,Yes,6.7,4,3,Yes,14.6,9.9,65.0
+BU2672,Sayan Ghosh,Male,21,CSE,5,Day Scholar,3,9.6,68.9,0,7.14,Graduate,Medium,Yes,No,No,No,5.9,3,3,No,12.4,12.5,39.0
+BU2673,Debojyoti Das,Male,21,BBA,5,Day Scholar,3,18.4,82.4,0,6.84,Postgraduate,Medium,Yes,No,No,No,8.2,2,1,No,16.5,19.6,61.0
+BU2674,Abhishek Das,Male,19,ECE,2,Hostel,1,4.3,88.3,2,4.39,Postgraduate,Low,Yes,No,Yes,Yes,8.7,2,1,No,7.4,13.6,48.0
+BU2675,Rahul Roy,Male,21,CSE,7,Day Scholar,1,4.7,60.3,0,6.0,Graduate,Medium,No,No,No,Yes,9.0,4,2,No,3.1,1.6,21.0
+BU2676,Dipanjan Mukherjee,Male,21,ECE,8,Day Scholar,1,14.9,77.0,0,9.23,Graduate,Medium,Yes,No,Yes,No,7.7,4,4,No,15.6,14.5,59.0
+BU2677,Partha Chakraborty,Male,20,IT,6,Day Scholar,1,4.7,48.0,1,6.04,Postgraduate,High,Yes,No,No,No,6.8,4,4,Yes,5.0,4.8,29.0
+BU2678,Ishita Das,Female,22,CSE,8,Hostel,1,7.2,82.7,0,6.36,School,Low,Yes,No,Yes,Yes,5.8,2,1,No,14.2,9.1,60.0
+BU2679,Mousumi Chakraborty,Female,22,Civil Engg,7,Hostel,1,9.7,100.0,0,8.44,Graduate,Medium,Yes,No,Yes,Yes,5.7,2,5,No,20.0,20.0,71.0
+BU2680,Sourav Das,Male,18,BBA,1,Day Scholar,3,15.3,72.5,0,8.61,Postgraduate,Low,Yes,No,Yes,Yes,6.8,2,1,No,12.9,14.6,65.0
+BU2681,Aditi Dutta,Female,22,CSE,7,Day Scholar,2,9.5,84.8,1,7.98,Postgraduate,Low,Yes,No,Yes,No,5.5,3,5,No,7.7,12.8,42.0
+BU2682,Payel Nandi,Female,20,BCA,5,Day Scholar,3,13.5,79.6,0,6.76,School,Medium,Yes,No,No,No,7.7,3,3,No,12.4,14.0,57.0
+BU2683,Vikram Sarkar,Male,20,IT,5,Day Scholar,2,10.0,70.6,1,6.1,Graduate,High,No,No,Yes,No,7.1,3,4,No,8.0,6.4,38.0
+BU2684,Madhuri Singh,Female,18,BBA,2,Hostel,1,11.0,75.1,0,7.03,Graduate,Medium,Yes,No,Yes,No,5.4,3,3,No,11.8,11.9,55.0
+BU2685,Debjani Halder,Female,20,IT,3,Hostel,1,12.7,82.8,0,8.19,School,Medium,Yes,Yes,Yes,No,6.6,3,4,No,17.9,16.1,58.0
+BU2686,Aritra Mukherjee,Male,19,BBA,3,Day Scholar,1,12.2,88.2,2,8.09,Graduate,High,Yes,No,No,No,7.8,2,5,No,16.6,13.3,58.0
+BU2687,Rima Chakraborty,Female,19,BCA,1,Hostel,1,11.0,69.2,1,6.11,Graduate,Low,Yes,No,No,No,8.1,3,1,No,7.9,9.0,45.0
+BU2688,Sayani Das,Female,20,IT,3,Day Scholar,1,5.7,42.9,5,4.0,Graduate,High,Yes,No,No,Yes,7.1,4,4,No,0.8,0.0,8.0
+BU2689,Aritra Singh,Male,18,Biotechnology,2,Day Scholar,4,6.8,70.0,0,7.58,School,Medium,Yes,No,No,Yes,7.5,3,5,No,16.6,12.6,50.0
+BU2690,Aditi Laha,Female,20,BBA,4,Day Scholar,2,10.4,86.1,0,6.86,School,Medium,Yes,No,No,No,7.2,3,3,Yes,7.7,11.5,52.0
+BU2691,Swati Gupta,Female,21,BBA,7,Hostel,1,4.1,65.1,1,6.08,Graduate,Medium,Yes,No,No,No,6.4,2,2,No,8.6,8.0,36.0
+BU2692,Priya Ghosh,Female,20,CSE,6,Day Scholar,4,17.5,86.3,0,7.14,Postgraduate,High,Yes,No,No,Yes,7.0,1,5,No,14.3,12.9,76.0
+BU2693,Kaushik Mondal,Male,20,IT,3,Day Scholar,2,3.2,65.9,3,7.63,School,High,Yes,No,No,No,7.0,3,1,No,14.9,12.4,43.0
+BU2694,Ankita Dutta,Female,21,IT,5,Day Scholar,1,11.0,57.5,0,6.82,Graduate,Medium,Yes,No,Yes,Yes,6.2,3,5,No,6.5,9.7,42.0
+BU2695,Riya Banerjee,Female,21,CSE,8,Hostel,1,4.4,59.8,1,5.82,School,Medium,Yes,Yes,Yes,No,7.1,5,2,No,4.8,5.1,16.0
+BU2696,Sayan Majumdar,Male,21,CSE,8,Day Scholar,4,3.9,67.1,2,5.32,School,Medium,Yes,No,Yes,Yes,6.8,3,3,Yes,4.3,4.4,36.0
+BU2510,Imran Dutta,Male,21,BBA,7,Day Scholar,2,13.1,75.9,0,7.05,Graduate,High,Yes,No,No,Yes,8.3,3,1,Yes,15.7,13.2,62.0
+BU2550,Madhuri Paul,Female,21,Civil Engg,6,Hostel,1,21.0,81.3,0,7.4,,Medium,Yes,No,Yes,No,6.2,4,2,No,18.3,17.3,76.0
+BU2600,Debjani Gupta,Female,20,ECE,4,Day Scholar,4,2.4,46.6,3,7.06,School,High,Yes,No,Yes,Yes,7.5,4,1,No,9.5,1.3,19.0
